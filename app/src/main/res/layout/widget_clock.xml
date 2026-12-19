@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RemoteViews поддерживают только LinearLayout/FrameLayout/RelativeLayout/GridLayout,
+     поэтому TableLayout убран: колонки сделаны отдельными вертикальными LinearLayout.
+     Каждая ячейка фиксированной высоты 24dp -> строки идеально совпадают,
+     а весь блок центрируется через layout_gravity="center". -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_bg"
+    android:padding="6dp"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Колонка имён -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/nameTop"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="Frutt"
+                android:gravity="end|center_vertical"
+                android:singleLine="true"
+                android:letterSpacing="0.02"
+                android:textColor="#FF5CE88A"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/nameBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="Эля"
+                android:gravity="end|center_vertical"
+                android:singleLine="true"
+                android:letterSpacing="0.02"
+                android:textColor="#FF5CE88A"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <!-- Колонка тире -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/dashTop"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="—"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:textColor="#FF5CE88A"
+                android:textSize="12sp"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/dashBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="—"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:textColor="#FF5CE88A"
+                android:textSize="12sp"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+
+        <!-- Колонка времени -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="start">
+
+            <TextView
+                android:id="@+id/timeTop"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="00:00"
+                android:gravity="start|center_vertical"
+                android:singleLine="true"
+                android:textColor="#FFFFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/timeBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="00:00"
+                android:gravity="start|center_vertical"
+                android:singleLine="true"
+                android:textColor="#FFFFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
